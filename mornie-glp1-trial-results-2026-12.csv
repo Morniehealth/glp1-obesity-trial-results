@@ -1,0 +1,164 @@
+trial,arm,measure,value,unit,ci95_low,ci95_high,participants,denominator,timepoint,estimand,source_section,doi
+STEP 1,Semaglutide 2.4 mg,body_weight_change,-14.9,%,,,,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Placebo,body_weight_change,-2.4,%,,,,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Semaglutide 2.4 mg vs placebo,body_weight_difference,-12.4,percentage points,-13.4,-11.5,,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Semaglutide 2.4 mg,reached_5pct_weight_loss,86.4,%,,,1047,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Placebo,reached_5pct_weight_loss,31.5,%,,,182,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Semaglutide 2.4 mg,reached_10pct_weight_loss,69.1,%,,,838,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Placebo,reached_10pct_weight_loss,12.0,%,,,69,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Semaglutide 2.4 mg,reached_15pct_weight_loss,50.5,%,,,612,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Placebo,reached_15pct_weight_loss,4.9,%,,,28,,Week 68,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Semaglutide 2.4 mg,discontinued_due_to_gi_events,4.5,%,,,59,,,,Abstract,10.1056/NEJMoa2032183
+STEP 1,Placebo,discontinued_due_to_gi_events,0.8,%,,,5,,,,Abstract,10.1056/NEJMoa2032183
+STEP 2,Semaglutide 2.4 mg,n_randomized,404,participants,,,,,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 1.0 mg,n_randomized,403,participants,,,,,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Placebo,n_randomized,403,participants,,,,,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 2.4 mg,body_weight_change,-9.6,%,,,,,Week 68,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Placebo,body_weight_change,-3.4,%,,,,,Week 68,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 2.4 mg vs placebo,body_weight_difference,-6.2,percentage points,-7.3,-5.2,,,Week 68,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 2.4 mg,reached_5pct_weight_loss,68.8,%,,,267,388,Week 68,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Placebo,reached_5pct_weight_loss,28.5,%,,,107,376,Week 68,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 2.4 mg,any_adverse_event,87.6,%,,,353,403,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 2.4 mg,gi_adverse_events,63.5,%,,,256,403,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 1.0 mg,any_adverse_event,81.8,%,,,329,402,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Semaglutide 1.0 mg,gi_adverse_events,57.5,%,,,231,402,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Placebo,any_adverse_event,76.9,%,,,309,402,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 2,Placebo,gi_adverse_events,34.3,%,,,138,402,,,Abstract,10.1016/S0140-6736(21)00213-0
+STEP 3,Semaglutide 2.4 mg,n_randomized,407,participants,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,n_randomized,204,participants,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,body_weight_change,-16.0,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,body_weight_change,-5.7,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg vs placebo,body_weight_difference,-10.3,percentage points,-12.0,-8.6,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,reached_5pct_weight_loss,86.6,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,reached_5pct_weight_loss,47.6,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,reached_10pct_weight_loss,75.3,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,reached_10pct_weight_loss,27.0,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,reached_15pct_weight_loss,55.8,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,reached_15pct_weight_loss,13.2,%,,,,,Week 68,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,gi_adverse_events,82.8,%,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,gi_adverse_events,63.2,%,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 3,Semaglutide 2.4 mg,discontinued_due_to_gi_events,3.4,%,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 3,Placebo,discontinued_due_to_gi_events,0,%,,,,,,,Abstract,10.1001/jama.2021.1831
+STEP 4,"Semaglutide 2.4 mg (run-in, all participants)",body_weight_change,-10.6,%,,,,,Weeks 0-20 (run-in),,Abstract,10.1001/jama.2021.3224
+STEP 4,Continued semaglutide 2.4 mg,n_randomized,535,participants,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 4,Switched to placebo,n_randomized,268,participants,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 4,Continued semaglutide 2.4 mg,body_weight_change,-7.9,%,,,,,Weeks 20-68,,Abstract,10.1001/jama.2021.3224
+STEP 4,Switched to placebo,body_weight_change,6.9,%,,,,,Weeks 20-68,,Abstract,10.1001/jama.2021.3224
+STEP 4,Continued semaglutide vs switched to placebo,body_weight_difference,-14.8,percentage points,-16.0,-13.5,,,Weeks 20-68,,Abstract,10.1001/jama.2021.3224
+STEP 4,Continued semaglutide 2.4 mg,gi_adverse_events,49.1,%,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 4,Switched to placebo,gi_adverse_events,26.1,%,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 4,Continued semaglutide 2.4 mg,discontinued_due_to_adverse_events,2.4,%,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 4,Switched to placebo,discontinued_due_to_adverse_events,2.2,%,,,,,,,Abstract,10.1001/jama.2021.3224
+STEP 5,Semaglutide 2.4 mg,n_randomized,152,participants,,,,,,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Placebo,n_randomized,152,participants,,,,,,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Semaglutide 2.4 mg,body_weight_change,-15.2,%,,,,,Week 104,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Placebo,body_weight_change,-2.6,%,,,,,Week 104,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Semaglutide 2.4 mg vs placebo,body_weight_difference,-12.6,percentage points,-15.3,-9.8,,,Week 104,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Semaglutide 2.4 mg,reached_5pct_weight_loss,77.1,%,,,,,Week 104,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Placebo,reached_5pct_weight_loss,34.4,%,,,,,Week 104,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Semaglutide 2.4 mg,gi_adverse_events,82.2,%,,,,,,,Abstract,10.1038/s41591-022-02026-4
+STEP 5,Placebo,gi_adverse_events,53.9,%,,,,,,,Abstract,10.1038/s41591-022-02026-4
+STEP 8,Semaglutide 2.4 mg,n_randomized,126,participants,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,n_randomized,127,participants,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Pooled placebo,n_randomized,85,participants,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,body_weight_change,-15.8,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,body_weight_change,-6.4,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Pooled placebo,body_weight_change,-1.9,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg vs liraglutide 3.0 mg,body_weight_difference,-9.4,percentage points,-12.0,-6.8,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,reached_10pct_weight_loss,70.9,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,reached_10pct_weight_loss,25.6,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,reached_15pct_weight_loss,55.6,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,reached_15pct_weight_loss,12.0,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,reached_20pct_weight_loss,38.5,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,reached_20pct_weight_loss,6.0,%,,,,,Week 68,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,discontinued_treatment_any_reason,13.5,%,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,discontinued_treatment_any_reason,27.6,%,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Semaglutide 2.4 mg,gi_adverse_events,84.1,%,,,,,,,Abstract,10.1001/jama.2021.23619
+STEP 8,Liraglutide 3.0 mg,gi_adverse_events,82.7,%,,,,,,,Abstract,10.1001/jama.2021.23619
+SELECT,Semaglutide 2.4 mg,n_randomized,8803,participants,,,,,,,Abstract,10.1056/NEJMoa2307563
+SELECT,Placebo,n_randomized,8801,participants,,,,,,,Abstract,10.1056/NEJMoa2307563
+SELECT,Semaglutide 2.4 mg,major_adverse_cardiovascular_events,6.5,%,,,569,8803,Mean follow-up 39.8 months,,Abstract,10.1056/NEJMoa2307563
+SELECT,Placebo,major_adverse_cardiovascular_events,8.0,%,,,701,8801,Mean follow-up 39.8 months,,Abstract,10.1056/NEJMoa2307563
+SELECT,Semaglutide 2.4 mg vs placebo,mace_hazard_ratio,0.80,hazard ratio,0.72,0.90,,,Mean follow-up 39.8 months,,Abstract,10.1056/NEJMoa2307563
+SELECT,Semaglutide 2.4 mg,discontinued_due_to_adverse_events,16.6,%,,,1461,,,,Abstract,10.1056/NEJMoa2307563
+SELECT,Placebo,discontinued_due_to_adverse_events,8.2,%,,,718,,,,Abstract,10.1056/NEJMoa2307563
+STEP-HFpEF,Semaglutide 2.4 mg,kccq_css_change,16.6,points,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Placebo,kccq_css_change,8.7,points,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg vs placebo,kccq_css_difference,7.8,points,4.8,10.9,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg,body_weight_change,-13.3,%,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Placebo,body_weight_change,-2.6,%,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg vs placebo,body_weight_difference,-10.7,percentage points,-11.9,-9.4,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg,six_minute_walk_change,21.5,m,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Placebo,six_minute_walk_change,1.2,m,,,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg vs placebo,six_minute_walk_difference,20.3,m,8.6,32.1,,,Week 52,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Semaglutide 2.4 mg,serious_adverse_events,13.3,%,,,35,,,,Abstract,10.1056/NEJMoa2306963
+STEP-HFpEF,Placebo,serious_adverse_events,26.7,%,,,71,,,,Abstract,10.1056/NEJMoa2306963
+SURMOUNT-1,Tirzepatide 5 mg,body_weight_change,-15.0,%,-15.9,-14.2,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 5 mg,reached_5pct_weight_loss,85,%,82,89,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 10 mg,body_weight_change,-19.5,%,-20.4,-18.5,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 10 mg,reached_5pct_weight_loss,89,%,86,92,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 15 mg,body_weight_change,-20.9,%,-21.8,-19.9,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 15 mg,reached_5pct_weight_loss,91,%,88,94,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Placebo,body_weight_change,-3.1,%,-4.3,-1.9,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Placebo,reached_5pct_weight_loss,35,%,30,39,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 10 mg,reached_20pct_weight_loss,50,%,46,54,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 15 mg,reached_20pct_weight_loss,57,%,53,61,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Placebo,reached_20pct_weight_loss,3,%,1,5,,,Week 72,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 5 mg,discontinued_due_to_adverse_events,4.3,%,,,,,,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 10 mg,discontinued_due_to_adverse_events,7.1,%,,,,,,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Tirzepatide 15 mg,discontinued_due_to_adverse_events,6.2,%,,,,,,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-1,Placebo,discontinued_due_to_adverse_events,2.6,%,,,,,,,Abstract,10.1056/NEJMoa2206038
+SURMOUNT-2,Tirzepatide 10 mg,n_randomized,312,participants,,,,,,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 15 mg,n_randomized,311,participants,,,,,,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Placebo,n_randomized,315,participants,,,,,,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 10 mg,body_weight_change,-12.8,%,,,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 15 mg,body_weight_change,-14.7,%,,,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Placebo,body_weight_change,-3.2,%,,,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 10 mg vs placebo,body_weight_difference,-9.6,percentage points,-11.1,-8.1,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 15 mg vs placebo,body_weight_difference,-11.6,percentage points,-13.0,-10.1,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Tirzepatide 10 mg and 15 mg (range),reached_5pct_weight_loss,79-83,%,,,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-2,Placebo,reached_5pct_weight_loss,32,%,,,,,Week 72,,Abstract,10.1016/S0140-6736(23)01200-X
+SURMOUNT-3,Tirzepatide MTD,n_randomized,287,participants,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,n_randomized,292,participants,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Participants (lead-in),body_weight_change,-6.9,%,,,,,12-week intensive lifestyle lead-in,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,body_weight_change,-18.4,%,,,,,Randomization to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,body_weight_change,2.5,%,,,,,Randomization to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD vs placebo,body_weight_difference,-20.8,percentage points,-23.2,-18.5,,,Randomization to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,body_weight_change,-21.1,%,,,,,Randomization to week 72,efficacy,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,body_weight_change,3.3,%,,,,,Randomization to week 72,efficacy,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD vs placebo,body_weight_difference,-24.5,percentage points,-26.1,-22.8,,,Randomization to week 72,efficacy,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,body_weight_change,-24.3,%,,,,,Study entry (week -12) to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,body_weight_change,-4.5,%,,,,,Study entry (week -12) to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,reached_5pct_additional_weight_loss,87.5,%,,,251,,Randomization to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,reached_5pct_additional_weight_loss,16.5,%,,,48,,Randomization to week 72,treatment-regimen,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,any_adverse_event,87.1,%,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,any_adverse_event,76.7,%,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,serious_adverse_events,5.9,%,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Placebo,serious_adverse_events,4.8,%,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-3,Tirzepatide MTD,discontinued_due_to_adverse_events,10.5,%,,,,,,,Article text (Results),10.1038/s41591-023-02597-w
+SURMOUNT-4,"Tirzepatide (lead-in, all participants)",body_weight_change,-20.9,%,,,,,Weeks 0-36 (lead-in),,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Continued tirzepatide,n_randomized,335,participants,,,,,,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Switched to placebo,n_randomized,335,participants,,,,,,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Continued tirzepatide,body_weight_change,-5.5,%,,,,,Weeks 36-88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Switched to placebo,body_weight_change,14.0,%,,,,,Weeks 36-88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Continued tirzepatide vs switched to placebo,body_weight_difference,-19.4,percentage points,-21.2,-17.7,,,Weeks 36-88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Continued tirzepatide,body_weight_change,-25.3,%,,,,,Weeks 0-88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Switched to placebo,body_weight_change,-9.9,%,,,,,Weeks 0-88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Continued tirzepatide,kept_80pct_of_lead_in_weight_loss,89.5,%,,,300,,Week 88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-4,Switched to placebo,kept_80pct_of_lead_in_weight_loss,16.6,%,,,,,Week 88,,Abstract,10.1001/jama.2023.24945
+SURMOUNT-5,Tirzepatide MTD,body_weight_change,-20.2,%,-21.4,-19.1,,,Week 72,,Abstract,10.1056/NEJMoa2416394
+SURMOUNT-5,Semaglutide MTD,body_weight_change,-13.7,%,-14.9,-12.6,,,Week 72,,Abstract,10.1056/NEJMoa2416394
+SURMOUNT-5,Tirzepatide MTD,waist_circumference_change,-18.4,cm,-19.6,-17.2,,,Week 72,,Abstract,10.1056/NEJMoa2416394
+SURMOUNT-5,Semaglutide MTD,waist_circumference_change,-13.0,cm,-14.3,-11.7,,,Week 72,,Abstract,10.1056/NEJMoa2416394
+SURMOUNT-OSA trial 1,All participants,baseline_ahi,51.5,events per hour,,,,,Baseline,,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 1,Tirzepatide MTD,ahi_change,-25.3,events per hour,-29.3,-21.2,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 1,Placebo,ahi_change,-5.3,events per hour,-9.4,-1.1,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 1,Tirzepatide MTD vs placebo,ahi_difference,-20.0,events per hour,-25.8,-14.2,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 1,Tirzepatide MTD,body_weight_change,-17.7,%,,,,,Week 52,,Table 2,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 1,Placebo,body_weight_change,-1.6,%,,,,,Week 52,,Table 2,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,All participants,baseline_ahi,49.5,events per hour,,,,,Baseline,,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,Tirzepatide MTD,ahi_change,-29.3,events per hour,-33.2,-25.4,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,Placebo,ahi_change,-5.5,events per hour,-9.9,-1.2,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,Tirzepatide MTD vs placebo,ahi_difference,-23.8,events per hour,-29.6,-17.9,,,Week 52,treatment-regimen,Abstract,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,Tirzepatide MTD,body_weight_change,-19.6,%,,,,,Week 52,,Table 2,10.1056/NEJMoa2404881
+SURMOUNT-OSA trial 2,Placebo,body_weight_change,-2.3,%,,,,,Week 52,,Table 2,10.1056/NEJMoa2404881
