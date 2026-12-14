@@ -1,0 +1,36 @@
+{
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "2026.12",
+  "creators": [
+    {
+      "name": "Mornie Health Inc."
+    }
+  ],
+  "title": "GLP-1 Obesity Trial Results (Semaglutide 2.4 mg and Tirzepatide)",
+  "description": "<p>Published results from 15 randomized trials of semaglutide and tirzepatide for weight management: STEP 1, 2, 3, 4, 5 and 8, SELECT, STEP-HFpEF, SURMOUNT-1 to 5 and SURMOUNT-OSA trials 1 and 2. Version 2026.12.</p><p>Files: <code>mornie-glp1-trials-2026-12.csv</code> (15 rows, one per trial: drug, brand-name product, design, arms, population, type 2 diabetes status, number randomized, treatment weeks, primary endpoints, and citation with DOI, PMID and NCT ID); <code>mornie-glp1-trial-results-2026-12.csv</code> (163 rows, one per reported result and arm: weight change, share reaching 5, 10, 15 or 20 percent weight loss, weight-loss maintenance, adverse events and discontinuation, and cardiovascular, heart failure and sleep apnea outcomes, with 95% confidence intervals, timepoint, estimand, source section and DOI).</p><p>Compiled by Mornie Health Inc. from the trial publications in N Engl J Med, Lancet, JAMA and Nat Med. These trials studied the brand-name products; compounded semaglutide and tirzepatide are not FDA-approved and were not studied in these trials. Not medical advice. More open data: <a href=\"https://mornie.health/research/glp-1-data\">https://mornie.health/research/glp-1-data</a></p>",
+  "keywords": [
+    "GLP-1",
+    "semaglutide",
+    "tirzepatide",
+    "obesity",
+    "clinical trials",
+    "STEP",
+    "SELECT",
+    "SURMOUNT",
+    "weight loss"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/Morniehealth/glp1-obesity-trial-results",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://mornie.health/research/glp-1-data",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
